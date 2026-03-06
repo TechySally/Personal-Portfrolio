@@ -1,51 +1,62 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
-  accentColor: "#1d4ed8",
+  name: "Sally Duru",
+  title: "Computer Engineering Student | Aspiring Software Developer",
+  description: "Portfolio website of Sally Duru",
+  accentColor: "#fc94af",
   social: {
-    email: "your-email@example.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
-    twitter: "https://x.com/rfitzio",
-    github: "https://github.com/RyanFitzgerald",
+    email: "sallyduru63@gmail.com",
+    linkedin: "https://www.linkedin.com/in/sally-duru/",
+    //twitter: "https://x.com/rfitzio", 
+    //github: "https://github.com/RyanFitzgerald",
   },
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    `I am a sophomore Computer Engineering student with a strong interest in how software and hardware work together to build efficient, 
+    reliable systems. I enjoy structured problem-solving, learning new technologies, and strengthening my technical foundation. 
+    Currently, I am focused on building meaningful projects and gaining hands-on experience through internships and collaborative work`,
+
+  skills: ["HTML", "CSS", "JavaScript", "Python", "C++", "Java"],
   projects: [
     {
-      name: "AI Dev Roundup Newsletter",
+      name: "Ultrasonic Distance-Based Parking Assistance System",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
-      link: "https://aidevroundup.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        `A microcontroller-based parking assistance prototype that detects nearby objects and provides real-time visual and audio 
+        feedback using LEDs, an LCD display, and a piezo buzzer. Designed to simulate practical embedded safety systems through 
+        integrated sensor and output control.`,
+
+      //link: "https://aidevroundup.com/?ref=devportfolio",
+      skills: ["C++", "Circuit Design", "Debugging & Testing","Embedded Systems Fundamentals"],
     },
     {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
+      name: "Bite The World",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        `A multipage website for a fictional international cooking event, featuring light/dark mode, a dynamic FAQ page, event scheduling,
+        and RSVP functionality. Focused on clean UI, smooth user experience, and well-structured, maintainable front-end code.`,
+
+      link: "https://bite-the-world.netlify.app/",
+      skills: ["HTML", "CSS", "JavaScript", "UI/UX Design"],
     },
-    {
+
+    //to add more just uncomment and fill in details
+   /* {
       name: "ExtensionKit",
       description:
         "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
       link: "https://extensionkit.io/?ref=devportfolio",
       skills: ["React", "Node.js", "AWS"],
-    },
+    },*/
   ],
   experience: [
     {
-      company: "Tech Company",
-      title: "Senior Software Engineer",
-      dateRange: "Jan 2022 - Present",
+      company: "National Society of Black Engineers (NSBE)",
+      title: "Telecommunications Chair",
+      dateRange: "Jan. 2025 - Present",
       bullets: [
-        "Led development of microservices architecture serving 1M+ users",
-        "Reduced API response times by 40% through optimization",
-        "Mentored team of 5 junior developers",
+        "Manage chapter communications with 100+ members through Social Media announcements",
+        "Answer inquiries from members and other student organizations",
+        "Maintain the chapter’s main communication platforms (LinkedIn, LinkTree, Discord)"
       ],
-    },
+    }, //to add more just uncomment and fill in details
+    /*
     {
       company: "Startup Inc",
       title: "Full Stack Developer",
@@ -65,19 +76,19 @@ export const siteConfig = {
         "Improved site performance scores by 35% on average",
         "Introduced modern JavaScript frameworks to legacy codebases",
       ],
-    },
+    },*/
+
   ],
   education: [
     {
-      school: "University Name",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
+      school: "The University of Texas at Dallas (UTD)",
+      degree: "Bachelor of Science in Computer Engineering",
+      dateRange: " May 2024 - Present",
       achievements: [
-        "Graduated Magna Cum Laude with 3.8 GPA",
-        "Dean's List all semesters",
-        "President of Computer Science Club",
+        "3.8 GPA",
+        "Deans List Fall 2024 and Spring 2025",
       ],
-    },
+    },/*
     {
       school: "Online Platform",
       degree: "Full Stack Development Certificate",
@@ -87,6 +98,6 @@ export const siteConfig = {
         "Built 10+ portfolio projects",
         "Specialized in React and Node.js",
       ],
-    },
+    },*/
   ],
 };
