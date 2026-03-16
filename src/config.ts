@@ -35,15 +35,21 @@ export const siteConfig = {
       link: "https://bite-the-world.netlify.app/",
       skills: ["HTML", "CSS", "JavaScript", "UI/UX Design"],
     },
+    {
+      name: "Savvy Sous-Chef AI Chatbot",
+      description: "AI-powered culinary assistant that generates creative recipes from limited ingredients and guides users with step-by-step cooking instructions through conversational interaction.",
+      link: "https://aistudio.instagram.com/ai/892427573617724/?utm_source=share",
+      skills: ["Prompt Engineering", "User Testing", "Conversational Design"],
+    },
 
-    //to add more just uncomment and fill in details
-   /* {
+    /*//to add more just uncomment and fill in details
+   {
       name: "ExtensionKit",
       description:
         "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
       link: "https://extensionkit.io/?ref=devportfolio",
       skills: ["React", "Node.js", "AWS"],
-    },*/
+    }, */
   ],
   experience: [
     {
