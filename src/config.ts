@@ -41,6 +41,14 @@ export const siteConfig = {
       link: "https://aistudio.instagram.com/ai/892427573617724/?utm_source=share",
       skills: ["Prompt Engineering", "User Testing", "Conversational Design"],
     },
+    {
+      name: "PhishGuard",
+      description: `Chrome extension that that provides real-time phishing detection in Gmail. It analyzes emails and generates a 0-100 
+      risk score accompanied by insights into potential threats. The results are seamlessly integrated into the Gmail interface through
+       a non-intrusive, color-coded badge, enabling users to assess email credibility instantly without disrupting their workflow.`,
+      //link: "https://aistudio.instagram.com/ai/892427573617724/?utm_source=share",
+      skills: ["TypeScript", "JavaScript","Vite", "OpenRouter AI","Chrome Extension API(Manifest V3)", "HTML", "CSS","JSON"],
+    },
 
     /*//to add more just uncomment and fill in details
    {
@@ -48,7 +56,7 @@ export const siteConfig = {
       description:
         "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
       link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+      skills: ["TypeScript", "JavaScript","Vite", "OpenRouter AI","Chrome Extension API(Manifest V3)", "HTML", "CSS","JSON"],
     }, */
   ],
   experience: [
